@@ -1,16 +1,26 @@
-## Hi there 👋
+# ¡Hola! Soy Jeanpierre Chipa 👋
 
-<!--
-**jach-dev/jach-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Soy estudiante de **Ingeniería de Software** (9.° ciclo) y **Desarrollador Full-Stack**, enfocado principalmente en el desarrollo de software robusto con **Java** y **Spring Boot** en el backend, y **Angular** en el frontend. 
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tecnologías y Herramientas
+
+- **Lenguajes & Backend:** Java, Spring Boot
+- **Frontend & Web:** Angular, TypeScript, HTML5, CSS3, JavaScript
+- **Bases de Datos:** MySQL, PostgreSQL
+- **DevOps & Herramientas:** GitHub Actions (CI/CD), Git, Postman
+
+---
+
+### 📊 Mis Estadísticas de GitHub
+
+![Estadísticas de GitHub](https://github-readme-stats.vercel.app/api?username=jach-dev&show_icons=true&theme=tokyonight&hide_border=true)
+![Lenguajes más usados](https://github-readme-stats.vercel.app/api/top-langs/?username=jach-dev&layout=compact&theme=tokyonight&hide_border=true)
+
+---
+
+### 📬 Conéctate conmigo
+
+- 💼 **LinkedIn:** [linkedin.com/in/jeanpierre-chipa](https://www.linkedin.com/in/jeanpierre-chipa/)
+- ✉️ **Correo:** [jeanpierre.chipa.r@gmail.com](mailto:jeanpierre.chipa.r@gmail.com)

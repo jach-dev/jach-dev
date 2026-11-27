@@ -1,6 +1,6 @@
 # ¡Hola! Soy Jeanpierre Chipa 👋
 
-Soy estudiante de **Ingeniería de Software** (9.° ciclo) y **Desarrollador Full-Stack**, enfocado principalmente en el desarrollo de software robusto con **Java** y **Spring Boot** en el backend, y **Angular** en el frontend. 
+Soy estudiante de **Ingeniería de Software** y **Desarrollador Full-Stack**, enfocado principalmente en el desarrollo de software robusto con **Java** y **Spring Boot** en el backend, y **Angular** en el frontend. 
 
 ---
 
